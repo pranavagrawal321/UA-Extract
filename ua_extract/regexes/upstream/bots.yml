@@ -703,6 +703,14 @@
     name: 'Meta Platforms, Inc.'
     url: 'https://www.meta.com/'
 
+- regex: 'HatchFeed'
+  name: 'Meta Muse'
+  category: 'AI Assistant'
+  url: 'https://agent.meta.ai'
+  producer:
+    name: 'Meta Platforms, Inc.'
+    url: 'https://www.meta.com/'
+
 - regex: 'FacebookBot'
   name: 'FacebookBot'
   category: 'Crawler'
@@ -6194,6 +6202,14 @@
   producer:
     name: 'Anthropic PBC'
     url: 'https://www.anthropic.com/'
+
+- regex: 'Parsebot'
+  name: 'Parsebot'
+  category: 'Crawler'
+  url: 'https://parseapi.com/bot'
+  producer:
+    name: 'ParseAPI'
+    url: 'https://parseapi.com'
 
 # Generic bots
 - regex: '(ABEvalBot|AdsTxtCrawlerTP|ArtelLeadRadar|DNSResearchBot|Dormouse|FinderGo|FormFinder|GitCrawlerBot|HanaleiBot|HubSeedsBot|ImportDomains|KenyaDomainScorer|LetrixLabs|PhishBucketRust|PostitLeadDiscovery|PrivacyPolicyBot|ProductLookoutBot|Robozilla|Secweb-Sectxt|SeoCherryBot|ShopifyChecker|SitemapCrawler\.de|SleepBot|StudyBot|The Knowledge AI|Thinkbot|ThinkChaos|TprAdsTxtCrawler|WATCrawler|ProspectorBR)'
